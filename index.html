@@ -23,6 +23,7 @@
   <div class="nav-links">
     <a href="#home">HOME</a>
     <a href="#skills">SKILLS</a>
+    <a href="#journey">JOURNEY</a>
     <a href="#contact">CONTACT</a>
   </div>
 
@@ -46,13 +47,13 @@
       <div class="hero-text">
         <h1 class="hero-title">
           HI, I'M <br />
-          <span class="gradient-text">AHAMED YASAR </span>
+          <span class="gradient-text">AHAMED YASAR T</span>
         </h1>
 
         <p class="hero-description">
           Electronics &amp; Communication Engineering Student passionate about
-          VLSI, building projects, solving problems, and sharing my
-          experience.
+          building projects, solving real world problems, and sharing my
+          journey with developers.
         </p>
 
         <div class="social-pills">
@@ -83,7 +84,7 @@
 
       <div class="stat-card">
         <i class="fab fa-linkedin stat-icon"></i>
-        <div class="stat-number" data-target="104">0</div>
+        <div class="stat-number" data-target="150">0</div>
         <div class="stat-label">NETWORK</div>
       </div>
 
@@ -102,10 +103,67 @@
     <div class="skill-tag">C Programming</div>
     <div class="skill-tag">Python</div>
     <div class="skill-tag">Arduino IDE</div>
-    <div class="skill-tag">Verilog</div>
-    <div class="skill-tag">PCB Designing</div>
-    <div class="skill-tag">KiCad</div>
+    <div class="skill-tag">IoT</div>
+    <div class="skill-tag">PCB Designing (Basics)</div>
+    <div class="skill-tag">VLSI (Learning)</div>
     <div class="skill-tag">Git &amp; GitHub</div>
+  </div>
+
+</section>
+
+
+<!-- MY JOURNEY SECTION (NEWEST FIRST) -->
+<section id="journey" class="section journey-section">
+
+  <h2 class="section-heading">MY JOURNEY</h2>
+  <div class="heading-line"></div>
+  <p class="journey-hint">Hover or tap a year or its photos to explore milestones</p>
+
+  <div class="journey-timeline">
+
+    <!-- 2026 MILESTONE CLUSTER (NEWEST FIRST) -->
+    <button type="button" class="journey-item pos-top" data-year="2026" aria-controls="journeyPanel">
+      <div class="journey-stack">
+        <div class="journey-photo photo-back-left">
+          <img src="pals2.jpg" alt="PALS Tinkathon 2026 group photo at DCE Chennai" />
+        </div>
+        <div class="journey-photo photo-front">
+          <img src="pals1.jpg" alt="Team winning PALS Tinkathon at DCE Chennai" />
+        </div>
+      </div>
+
+      <div class="journey-year-row">
+        <span class="journey-year">2026</span>
+        <span class="journey-underline"></span>
+      </div>
+    </button>
+
+    <!-- 2025 MILESTONE CLUSTER (EMPTY FOR NOW) -->
+    <button type="button" class="journey-item pos-bottom" data-year="2025" aria-controls="journeyPanel">
+      <div class="journey-stack">
+        <div class="journey-photo photo-back-left photo-empty"></div>
+        <div class="journey-photo photo-front photo-empty">
+          <i class="far fa-clock"></i>
+          <span>Coming Soon</span>
+        </div>
+      </div>
+
+      <div class="journey-year-row">
+        <span class="journey-year">2025</span>
+        <span class="journey-underline"></span>
+      </div>
+    </button>
+
+  </div>
+
+  <!-- DYNAMIC EVENT DETAIL PANEL (AUTO-UPDATES FROM script.js) -->
+  <div id="journeyPanel" class="journey-panel" aria-live="polite">
+    <div class="journey-panel-header">
+      <span id="journeyPanelYear" class="journey-panel-year">2026</span>
+      <span id="journeyPanelMeta" class="journey-panel-meta"></span>
+    </div>
+    <ul id="journeyEventList" class="journey-event-list"></ul>
+    <p id="journeyPanelSummary" class="journey-panel-summary"></p>
   </div>
 
 </section>
@@ -154,6 +212,16 @@
   </div>
 
 </section>
+
+
+<!-- LIGHTBOX FOR VIEWING EVENT PHOTOS FULLSCREEN -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Event photo preview">
+  <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close photo">
+    <i class="fas fa-times"></i>
+  </button>
+  <img id="lightboxImg" src="" alt="" />
+  <p id="lightboxCaption" class="lightbox-caption"></p>
+</div>
 
 
 <script src="script.js"></script>
